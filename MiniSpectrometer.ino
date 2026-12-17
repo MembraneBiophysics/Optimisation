@@ -1,5 +1,5 @@
 // Imperial College London - Department of Chemistry
-// Mini Spectrometer
+// Mini Spectrometer - Controlling an Adafruit AS7341
 // Nick Brooks 2021
 // Version NB1.3 30-1-21
 
