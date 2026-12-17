@@ -12,8 +12,7 @@ from adafruit import *
 from pathlib import Path
 import os 
 import time
-from datetime import date
-from datetime import datetime
+from datetime import date, datetime
 import pandas as pd
 from scipy.optimize import curve_fit 
 from scipy import interpolate
@@ -24,10 +23,7 @@ from IPython.display import display, clear_output
 import subprocess
 import sys
 import matplotlib.pyplot as plt
-
-
 import threading
-import pandas as pd
 import numpy as np
 import queue
 from queue import Queue, Empty
